@@ -21,7 +21,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇦🇹 AT 03 - laolin
   type: vmess
   server: 154.47.19.225
@@ -32,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇹 AT 04 - laolin
   type: vmess
   server: 154.47.19.225
@@ -46,10 +46,10 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 05 - laolin
   type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇹 AT 06 - laolin
   type: vmess
@@ -61,7 +61,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇦🇹 AT 07 - laolin
   type: vmess
   server: 154.47.19.225
@@ -74,6 +74,42 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 08 - laolin
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
+- name: 🇦🇹 AT 09 - laolin
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 10 - laolin
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 11 - laolin
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
+- name: 🇦🇹 AT 12 - laolin
   type: vmess
   server: 154.47.19.225
   port: 1270
@@ -97,6 +133,10 @@ proxy-groups:
   - 🇦🇹 AT 06 - laolin
   - 🇦🇹 AT 07 - laolin
   - 🇦🇹 AT 08 - laolin
+  - 🇦🇹 AT 09 - laolin
+  - 🇦🇹 AT 10 - laolin
+  - 🇦🇹 AT 11 - laolin
+  - 🇦🇹 AT 12 - laolin
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -110,5 +150,9 @@ proxy-groups:
   - 🇦🇹 AT 06 - laolin
   - 🇦🇹 AT 07 - laolin
   - 🇦🇹 AT 08 - laolin
+  - 🇦🇹 AT 09 - laolin
+  - 🇦🇹 AT 10 - laolin
+  - 🇦🇹 AT 11 - laolin
+  - 🇦🇹 AT 12 - laolin
 rules:
 - MATCH,PROXIES
