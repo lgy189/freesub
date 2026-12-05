@@ -15,6 +15,36 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 02 - laolin
   type: vless
+  server: a7dc6bg.pl7.nodegate.club
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U
+  servername: a7dc6bg.pl7.nodegate.club
+  client-fingerprint: firefox
+- name: 🇵🇱 PL 03 - laolin
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 04 - laolin
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 05 - laolin
+  type: vless
   server: 144.31.171.20
   port: 443
   uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
@@ -29,6 +59,9 @@ proxy-groups:
   - AUTO
   - 🇵🇱 PL 01 - laolin
   - 🇵🇱 PL 02 - laolin
+  - 🇵🇱 PL 03 - laolin
+  - 🇵🇱 PL 04 - laolin
+  - 🇵🇱 PL 05 - laolin
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -36,5 +69,8 @@ proxy-groups:
   proxies:
   - 🇵🇱 PL 01 - laolin
   - 🇵🇱 PL 02 - laolin
+  - 🇵🇱 PL 03 - laolin
+  - 🇵🇱 PL 04 - laolin
+  - 🇵🇱 PL 05 - laolin
 rules:
 - MATCH,PROXIES
