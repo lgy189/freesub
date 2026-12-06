@@ -20,174 +20,32 @@ proxies:
       Host: gemini.mrparazit.dev
 - name: 🌐 其他地区 (Other) 02 - laolin
   type: vless
-  server: 8.6.112.86
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 03 - laolin
-  type: vless
-  server: 104.20.6.134
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 04 - laolin
-  type: vless
-  server: 104.16.80.73
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 05 - laolin
-  type: vless
-  server: 104.20.5.134
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 06 - laolin
-  type: vless
-  server: 172.67.68.157
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 07 - laolin
-  type: vless
-  server: 104.16.6.70
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 08 - laolin
-  type: vless
-  server: 104.16.6.70
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 09 - laolin
-  type: vless
-  server: 188.114.99.0
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 10 - laolin
-  type: vless
-  server: 104.26.12.31
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 11 - laolin
-  type: vless
-  server: 104.20.5.134
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 12 - laolin
-  type: vless
-  server: 8.6.112.86
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 13 - laolin
-  type: vless
-  server: 104.21.0.1
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🌐 其他地区 (Other) 14 - laolin
-  type: vless
-  server: 104.16.10.72
+  server: tww.cf.877774.xyz
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 2c366360-0333-4738-9423-6d5b378e3594
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: tw1.bbusxxxh.top
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /images
     headers:
-      Host: jp3.yohototo.top
+      Host: tw1.bbusxxxh.top
+- name: 🌐 其他地区 (Other) 03 - laolin
+  type: vless
+  server: 104.21.52.198
+  port: 443
+  uuid: b52e2f3f-b073-4d1d-bdd5-aa4efcc4297e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: gemini.mrparazit.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: gemini.mrparazit.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -196,17 +54,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - laolin
   - 🌐 其他地区 (Other) 02 - laolin
   - 🌐 其他地区 (Other) 03 - laolin
-  - 🌐 其他地区 (Other) 04 - laolin
-  - 🌐 其他地区 (Other) 05 - laolin
-  - 🌐 其他地区 (Other) 06 - laolin
-  - 🌐 其他地区 (Other) 07 - laolin
-  - 🌐 其他地区 (Other) 08 - laolin
-  - 🌐 其他地区 (Other) 09 - laolin
-  - 🌐 其他地区 (Other) 10 - laolin
-  - 🌐 其他地区 (Other) 11 - laolin
-  - 🌐 其他地区 (Other) 12 - laolin
-  - 🌐 其他地区 (Other) 13 - laolin
-  - 🌐 其他地区 (Other) 14 - laolin
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -215,16 +62,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - laolin
   - 🌐 其他地区 (Other) 02 - laolin
   - 🌐 其他地区 (Other) 03 - laolin
-  - 🌐 其他地区 (Other) 04 - laolin
-  - 🌐 其他地区 (Other) 05 - laolin
-  - 🌐 其他地区 (Other) 06 - laolin
-  - 🌐 其他地区 (Other) 07 - laolin
-  - 🌐 其他地区 (Other) 08 - laolin
-  - 🌐 其他地区 (Other) 09 - laolin
-  - 🌐 其他地区 (Other) 10 - laolin
-  - 🌐 其他地区 (Other) 11 - laolin
-  - 🌐 其他地区 (Other) 12 - laolin
-  - 🌐 其他地区 (Other) 13 - laolin
-  - 🌐 其他地区 (Other) 14 - laolin
 rules:
 - MATCH,PROXIES
