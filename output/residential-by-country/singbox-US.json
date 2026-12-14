@@ -6,16 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇱 IL 01 - laolin",
-        "🇮🇱 IL 02 - laolin"
+        "🇺🇸 美国 (United States) 01 (家宽) - laolin",
+        "🇺🇸 美国 (United States) 02 (家宽) - laolin"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇱 IL 01 - laolin",
-        "🇮🇱 IL 02 - laolin"
+        "🇺🇸 美国 (United States) 01 (家宽) - laolin",
+        "🇺🇸 美国 (United States) 02 (家宽) - laolin"
       ],
       "url": "https://www.google.com/generate_204"
     },
