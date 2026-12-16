@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - laolin
   type: vmess
-  server: 195.86.42.144
-  port: 1270
+  server: 82.152.192.21
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -17,7 +17,7 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 02 - laolin
   type: vmess
-  server: 82.152.192.110
+  server: 195.86.42.144
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,6 +28,61 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 03 - laolin
   type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 04 - laolin
+  type: vmess
+  server: 188.191.111.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 05 - laolin
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 06 - laolin
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 195.86.42.144
+- name: 🇧🇪 BE 07 - laolin
+  type: vmess
+  server: 82.152.192.118
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 08 - laolin
+  type: vmess
   server: 82.152.192.110
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -37,6 +92,83 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇪 BE 09 - laolin
+  type: vmess
+  server: 82.152.192.118
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 10 - laolin
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 11 - laolin
+  type: vmess
+  server: 82.152.192.21
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 12 - laolin
+  type: vmess
+  server: 82.152.192.110
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 13 - laolin
+  type: vmess
+  server: 188.191.111.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 14 - laolin
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 15 - laolin
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 195.86.42.144
 proxy-groups:
 - name: PROXIES
   type: select
@@ -45,6 +177,18 @@ proxy-groups:
   - 🇧🇪 BE 01 - laolin
   - 🇧🇪 BE 02 - laolin
   - 🇧🇪 BE 03 - laolin
+  - 🇧🇪 BE 04 - laolin
+  - 🇧🇪 BE 05 - laolin
+  - 🇧🇪 BE 06 - laolin
+  - 🇧🇪 BE 07 - laolin
+  - 🇧🇪 BE 08 - laolin
+  - 🇧🇪 BE 09 - laolin
+  - 🇧🇪 BE 10 - laolin
+  - 🇧🇪 BE 11 - laolin
+  - 🇧🇪 BE 12 - laolin
+  - 🇧🇪 BE 13 - laolin
+  - 🇧🇪 BE 14 - laolin
+  - 🇧🇪 BE 15 - laolin
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,5 +197,17 @@ proxy-groups:
   - 🇧🇪 BE 01 - laolin
   - 🇧🇪 BE 02 - laolin
   - 🇧🇪 BE 03 - laolin
+  - 🇧🇪 BE 04 - laolin
+  - 🇧🇪 BE 05 - laolin
+  - 🇧🇪 BE 06 - laolin
+  - 🇧🇪 BE 07 - laolin
+  - 🇧🇪 BE 08 - laolin
+  - 🇧🇪 BE 09 - laolin
+  - 🇧🇪 BE 10 - laolin
+  - 🇧🇪 BE 11 - laolin
+  - 🇧🇪 BE 12 - laolin
+  - 🇧🇪 BE 13 - laolin
+  - 🇧🇪 BE 14 - laolin
+  - 🇧🇪 BE 15 - laolin
 rules:
 - MATCH,PROXIES
