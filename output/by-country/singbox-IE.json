@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇮🇪 IE 01 - laolin",
+        "🇮🇪 IE 02 - laolin",
+        "🇮🇪 IE 03 - laolin",
+        "🇮🇪 IE 04 - laolin"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇮🇪 IE 01 - laolin",
+        "🇮🇪 IE 02 - laolin",
+        "🇮🇪 IE 03 - laolin",
+        "🇮🇪 IE 04 - laolin"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
