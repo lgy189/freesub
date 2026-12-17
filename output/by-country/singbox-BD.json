@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇧🇩 BD 01 - laolin",
+        "🇧🇩 BD 02 - laolin",
+        "🇧🇩 BD 03 - laolin",
+        "🇧🇩 BD 04 - laolin",
+        "🇧🇩 BD 05 - laolin",
+        "🇧🇩 BD 06 - laolin",
+        "🇧🇩 BD 07 - laolin",
+        "🇧🇩 BD 08 - laolin",
+        "🇧🇩 BD 09 - laolin"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇧🇩 BD 01 - laolin",
+        "🇧🇩 BD 02 - laolin",
+        "🇧🇩 BD 03 - laolin",
+        "🇧🇩 BD 04 - laolin",
+        "🇧🇩 BD 05 - laolin",
+        "🇧🇩 BD 06 - laolin",
+        "🇧🇩 BD 07 - laolin",
+        "🇧🇩 BD 08 - laolin",
+        "🇧🇩 BD 09 - laolin"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

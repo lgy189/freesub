@@ -6,16 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇷 HR 01 - laolin",
-        "🇭🇷 HR 02 - laolin"
+        "🇭🇷 HR 01 - laolin"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇷 HR 01 - laolin",
-        "🇭🇷 HR 02 - laolin"
+        "🇭🇷 HR 01 - laolin"
       ],
       "url": "https://www.google.com/generate_204"
     },
