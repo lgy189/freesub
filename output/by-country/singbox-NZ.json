@@ -6,16 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇿 NZ 01 - laolin",
-        "🇳🇿 NZ 02 - laolin"
+        "🇳🇿 NZ 01 - laolin"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇿 NZ 01 - laolin",
-        "🇳🇿 NZ 02 - laolin"
+        "🇳🇿 NZ 01 - laolin"
       ],
       "url": "https://www.google.com/generate_204"
     },

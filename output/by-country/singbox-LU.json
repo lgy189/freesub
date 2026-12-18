@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇺 LU 01 - laolin"
+        "🇱🇺 LU 01 - laolin",
+        "🇱🇺 LU 02 - laolin",
+        "🇱🇺 LU 03 - laolin"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇺 LU 01 - laolin"
+        "🇱🇺 LU 01 - laolin",
+        "🇱🇺 LU 02 - laolin",
+        "🇱🇺 LU 03 - laolin"
       ],
       "url": "https://www.google.com/generate_204"
     },
