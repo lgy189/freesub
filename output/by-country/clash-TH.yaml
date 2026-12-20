@@ -16,46 +16,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 02 - laolin
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 03 - laolin
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 04 - laolin
-  type: ss
-  server: 158.173.247.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇭 TH 05 - laolin
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 06 - laolin
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -68,7 +28,7 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 TH 07 - laolin
+- name: 🇹🇭 TH 03 - laolin
   type: vmess
   server: 158.173.247.130
   port: 11371
@@ -79,7 +39,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 08 - laolin
+- name: 🇹🇭 TH 04 - laolin
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -92,7 +52,7 @@ proxies:
     path: /ggf
     headers:
       Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 TH 09 - laolin
+- name: 🇹🇭 TH 05 - laolin
   type: vmess
   server: 158.173.247.130
   port: 11371
@@ -102,8 +62,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 10 - laolin
+  servername: xmfhlpy.com
+- name: 🇹🇭 TH 06 - laolin
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /hag
+    headers:
+      Host: dqui7e5fwurxg.cloudfront.net
+- name: 🇹🇭 TH 07 - laolin
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -116,7 +89,20 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 TH 11 - laolin
+- name: 🇹🇭 TH 08 - laolin
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 TH 09 - laolin
   type: vmess
   server: 158.173.247.130
   port: 11371
@@ -127,6 +113,46 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇭 TH 10 - laolin
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 11 - laolin
+  type: ss
+  server: 158.173.247.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇭 TH 12 - laolin
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 13 - laolin
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -143,6 +169,8 @@ proxy-groups:
   - 🇹🇭 TH 09 - laolin
   - 🇹🇭 TH 10 - laolin
   - 🇹🇭 TH 11 - laolin
+  - 🇹🇭 TH 12 - laolin
+  - 🇹🇭 TH 13 - laolin
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -159,5 +187,7 @@ proxy-groups:
   - 🇹🇭 TH 09 - laolin
   - 🇹🇭 TH 10 - laolin
   - 🇹🇭 TH 11 - laolin
+  - 🇹🇭 TH 12 - laolin
+  - 🇹🇭 TH 13 - laolin
 rules:
 - MATCH,PROXIES
