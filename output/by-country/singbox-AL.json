@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇭 KH 01 - laolin"
+        "🇦🇱 AL 01 - laolin",
+        "🇦🇱 AL 02 - laolin",
+        "🇦🇱 AL 03 - laolin",
+        "🇦🇱 AL 04 - laolin",
+        "🇦🇱 AL 05 - laolin"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇭 KH 01 - laolin"
+        "🇦🇱 AL 01 - laolin",
+        "🇦🇱 AL 02 - laolin",
+        "🇦🇱 AL 03 - laolin",
+        "🇦🇱 AL 04 - laolin",
+        "🇦🇱 AL 05 - laolin"
       ],
       "url": "https://www.google.com/generate_204"
     },
