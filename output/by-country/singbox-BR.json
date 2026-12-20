@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇷 BR 01 - laolin"
+        "🇧🇷 BR 01 - laolin",
+        "🇧🇷 BR 02 - laolin",
+        "🇧🇷 BR 03 - laolin",
+        "🇧🇷 BR 04 - laolin",
+        "🇧🇷 BR 05 - laolin"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇷 BR 01 - laolin"
+        "🇧🇷 BR 01 - laolin",
+        "🇧🇷 BR 02 - laolin",
+        "🇧🇷 BR 03 - laolin",
+        "🇧🇷 BR 04 - laolin",
+        "🇧🇷 BR 05 - laolin"
       ],
       "url": "https://www.google.com/generate_204"
     },
