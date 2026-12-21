@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇭 KH 01 - laolin"
+        "🇰🇭 KH 01 - laolin",
+        "🇰🇭 KH 02 - laolin"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇭 KH 01 - laolin"
+        "🇰🇭 KH 01 - laolin",
+        "🇰🇭 KH 02 - laolin"
       ],
       "url": "https://www.google.com/generate_204"
     },
