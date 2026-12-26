@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - laolin
-  type: ss
-  server: 155.117.141.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇳 印度 (India) 02 - laolin
   type: vmess
   server: 155.117.141.17
   port: 1270
@@ -22,7 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇳 印度 (India) 03 - laolin
+- name: 🇮🇳 印度 (India) 02 - laolin
   type: vmess
   server: 155.117.141.6
   port: 11371
@@ -33,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇳 印度 (India) 04 - laolin
+- name: 🇮🇳 印度 (India) 03 - laolin
   type: vmess
   server: 155.117.141.8
   port: 1270
@@ -43,11 +36,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 155.117.141.8
+- name: 🇮🇳 印度 (India) 04 - laolin
+  type: vmess
+  server: 155.117.141.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 155.117.141.6
 - name: 🇮🇳 印度 (India) 05 - laolin
   type: vmess
-  server: 155.117.141.8
-  port: 1270
+  server: 155.117.141.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -68,7 +72,7 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 07 - laolin
   type: vmess
-  server: 155.117.141.17
+  server: 155.117.141.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -79,6 +83,17 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 08 - laolin
   type: vmess
+  server: 155.117.141.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 155.117.141.17
+- name: 🇮🇳 印度 (India) 09 - laolin
+  type: vmess
   server: 155.117.141.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -87,8 +102,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇳 印度 (India) 09 - laolin
+  servername: ''
+- name: 🇮🇳 印度 (India) 10 - laolin
+  type: ss
+  server: 155.117.141.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇳 印度 (India) 11 - laolin
   type: vmess
   server: 155.117.141.6
   port: 11371
@@ -98,21 +120,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 155.117.141.6
-- name: 🇮🇳 印度 (India) 10 - laolin
+  servername: ''
+- name: 🇮🇳 印度 (India) 12 - laolin
   type: vmess
-  server: 155.117.141.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇳 印度 (India) 11 - laolin
-  type: vmess
-  server: 155.117.141.8
+  server: 155.117.141.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -121,13 +132,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇳 印度 (India) 12 - laolin
-  type: ss
-  server: 155.117.141.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇮🇳 印度 (India) 13 - laolin
   type: vmess
   server: 155.117.141.15
@@ -138,21 +142,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇳 印度 (India) 14 - laolin
   type: vmess
-  server: 155.117.141.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇳 印度 (India) 15 - laolin
-  type: vmess
-  server: 155.117.141.8
+  server: 155.117.141.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -160,7 +153,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 155.117.141.8
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -180,7 +173,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 12 - laolin
   - 🇮🇳 印度 (India) 13 - laolin
   - 🇮🇳 印度 (India) 14 - laolin
-  - 🇮🇳 印度 (India) 15 - laolin
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -200,6 +192,5 @@ proxy-groups:
   - 🇮🇳 印度 (India) 12 - laolin
   - 🇮🇳 印度 (India) 13 - laolin
   - 🇮🇳 印度 (India) 14 - laolin
-  - 🇮🇳 印度 (India) 15 - laolin
 rules:
 - MATCH,PROXIES
