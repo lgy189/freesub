@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - laolin
   type: vmess
-  server: 136.176.200.15
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - laolin
   type: vmess
   server: 136.176.200.6
@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - laolin
   type: vmess
   server: 136.176.200.8
@@ -47,11 +47,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 05 - laolin
   type: vmess
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -60,16 +60,9 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 06 - laolin
-  type: ss
-  server: 136.176.200.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇼 中国台湾 (Taiwan) 07 - laolin
   type: vmess
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -77,6 +70,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇹🇼 中国台湾 (Taiwan) 07 - laolin
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 08 - laolin
   type: vmess
   server: 136.176.200.15
@@ -112,17 +116,6 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 11 - laolin
   type: vmess
-  server: 136.176.200.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 12 - laolin
-  type: vmess
   server: 136.176.200.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -132,9 +125,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 13 - laolin
+- name: 🇹🇼 中国台湾 (Taiwan) 12 - laolin
   type: vmess
-  server: 136.176.200.8
+  server: 136.176.200.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -143,14 +136,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 14 - laolin
-  type: ss
-  server: 136.176.200.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇼 中国台湾 (Taiwan) 13 - laolin
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇹🇼 中国台湾 (Taiwan) 15 - laolin
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 14 - laolin
   type: vmess
   server: 136.176.200.15
   port: 11371
@@ -161,31 +158,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 16 - laolin
-  type: vmess
-  server: 136.176.200.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 17 - laolin
-  type: vless
-  server: www.npmjs.com
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -205,9 +177,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 12 - laolin
   - 🇹🇼 中国台湾 (Taiwan) 13 - laolin
   - 🇹🇼 中国台湾 (Taiwan) 14 - laolin
-  - 🇹🇼 中国台湾 (Taiwan) 15 - laolin
-  - 🇹🇼 中国台湾 (Taiwan) 16 - laolin
-  - 🇹🇼 中国台湾 (Taiwan) 17 - laolin
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -227,8 +196,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 12 - laolin
   - 🇹🇼 中国台湾 (Taiwan) 13 - laolin
   - 🇹🇼 中国台湾 (Taiwan) 14 - laolin
-  - 🇹🇼 中国台湾 (Taiwan) 15 - laolin
-  - 🇹🇼 中国台湾 (Taiwan) 16 - laolin
-  - 🇹🇼 中国台湾 (Taiwan) 17 - laolin
 rules:
 - MATCH,PROXIES
