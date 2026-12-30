@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - laolin
   type: vmess
-  server: 155.117.141.15
+  server: 155.117.141.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,7 +28,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 03 - laolin
   type: vmess
-  server: 155.117.141.6
+  server: 155.117.141.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -39,8 +39,8 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 04 - laolin
   type: vmess
-  server: 155.117.141.17
-  port: 1270
+  server: 155.117.141.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -49,28 +49,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 05 - laolin
-  type: vmess
-  server: 155.117.141.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇳 印度 (India) 06 - laolin
-  type: vmess
-  server: 155.117.141.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇳 印度 (India) 07 - laolin
   type: vmess
   server: 155.117.141.8
   port: 1270
@@ -81,18 +59,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇮🇳 印度 (India) 08 - laolin
-  type: vmess
-  server: 155.117.141.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇳 印度 (India) 09 - laolin
+- name: 🇮🇳 印度 (India) 06 - laolin
   type: vmess
   server: 155.117.141.15
   port: 11371
@@ -103,6 +70,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇮🇳 印度 (India) 07 - laolin
+  type: vmess
+  server: 155.117.141.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇮🇳 印度 (India) 08 - laolin
+  type: vmess
+  server: 155.117.141.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇮🇳 印度 (India) 09 - laolin
+  type: vmess
+  server: 155.117.141.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 10 - laolin
   type: vmess
   server: 155.117.141.17
